@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/pine/Documents/Projects/Programming/music_app_with_gang/build",
+  "command": "/nix/store/jk1gs3v3ykcn4k7kdwrl5i20gpf6g7nj-clang-wrapper-21.1.8/bin/clang++ -g -std=gnu++20 -o CMakeFiles/sample-app.dir/src/main.cpp.o -c /home/pine/Documents/Projects/Programming/music_app_with_gang/src/main.cpp",
+  "file": "/home/pine/Documents/Projects/Programming/music_app_with_gang/src/main.cpp",
+  "output": "/home/pine/Documents/Projects/Programming/music_app_with_gang/build/CMakeFiles/sample-app.dir/src/main.cpp.o"
+}
+]
