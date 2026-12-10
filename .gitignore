@@ -1,0 +1,13 @@
+#Enviroment stuff
+.envrc
+.direnv
+
+#Build
+build
+
+#Vscode
+.vscode
+.cache
+
+#Nixy stuff
+flake.lock
