@@ -1,0 +1,11 @@
+-DQT_WIDGETS_LIB
+-DQT_GUI_LIB
+-DQT_CORE_LIB
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include/QtWidgets
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include/QtGui
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include/QtCore
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/mkspecs/linux-g++
+-I/nix/store/0xijbr6p1cdmzg7qhaf1gmyffjcjarhs-qtbase-6.12.0/include
